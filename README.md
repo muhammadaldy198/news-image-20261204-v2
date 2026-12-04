@@ -4,6 +4,7 @@ One image summing up the world's news of Friday 4 December 2026:
 25 dated stories across six continents, with three lead stories,
 ten pictured cards, a pin map, twelve further briefs and a date
 check naming the previous day's stories that were left out.
+Entered in [make.fun's 4 December news image competition](https://make.fun/bounty/news-image-20261204).
 
 ![entry](entry.png)
 
